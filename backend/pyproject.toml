@@ -8,7 +8,7 @@ dependencies = [
     "djangorestframework~=3.16",
     "djangorestframework-simplejwt~=5.5",
     "dj-rest-auth[with_social]~=7.2",
-    "django-allauth~=65.0",
+    "django-allauth~=65.22",
     "psycopg[binary]~=3.3",
     "drf-spectacular",
     "django-cors-headers",
@@ -21,7 +21,7 @@ dependencies = [
 
 [project.optional-dependencies]
 export = [  # Parquet export (manage.py export_analytics)
-    "pyarrow>=18",
+    "pyarrow>=26.0.1",
 ]
 
 [dependency-groups]
@@ -31,9 +31,9 @@ dev = [
     "pytest-django",
     "pytest-timeout",
     "pytest-env",
-    "mypy>=2.4.0",
+    "mypy>=2.4.1",
     "django-stubs[compatible-mypy]>=6.1.2",
-    "djangorestframework-stubs>=3.18.1",
+    "djangorestframework-stubs>=3.18.2",
 ]
 
 [tool.uv]
